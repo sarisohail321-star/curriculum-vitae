@@ -1,0 +1,15 @@
+*{
+  background-color: black;
+  color: white;
+}
+h1,h2 {
+
+    background-color: darkred;
+    color: yellow;
+}
+p {
+    color: blue;
+}
+li,strong {
+    color: brown;
+}
